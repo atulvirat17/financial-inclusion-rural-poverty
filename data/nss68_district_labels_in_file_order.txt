@@ -1,0 +1,629 @@
+# District names attached to District_Code in the 68th-round Type 2 Stata file, in the order stored.
+# The file stores these labels without their codes, so use them only as a reading aid; confirm codes
+# against MoSPI's list of NSS districts for the 68th round.
+Kupwara
+Baramula
+Srinagar
+Badgam
+Pulwama
+Anantnag
+Leh (Ladakh)
+Kargil
+Doda
+Udhampur
+Punch
+Rajauri
+Jammu
+Kathua
+Chamba
+Kangra
+Lahul & Spiti
+Kullu
+Mandi
+Hamirpur
+Una
+Bilaspur
+Solan
+Sirmaur
+Shimla
+Kinnaur
+Gurdaspur
+Amritsar
+Kapurthala
+Jalandhar
+Hoshiarpur
+Nawanshahr
+Rupnagar
+Fatehgarh Sahib
+Ludhiana
+Moga
+Firozpur
+Muktsar
+Faridkot
+Bathinda
+Mansa
+Sangrur
+Patiala
+S J A S Nagar (Mohali)
+Barnala
+Tarn Taran
+Chandigarh
+Uttarkashi
+Chamoli
+Rudraprayag
+Tehri Garhwal
+Dehradun
+Garhwal
+Pithoragarh
+Bageshwar
+Almora
+Champawat
+Nainital
+Udham Singh Nagar
+Hardwar
+Nainital(Hills)
+Dehradun(Hills)
+Panchkula
+Ambala
+Yamunanagar
+Kurukshetra
+Kaithal
+Karnal
+Panipat
+Sonipat
+Jind
+Fatehabad
+Sirsa
+Hisar
+Bhiwani
+Rohtak
+Jhajjar
+Mahendragarh
+Rewari
+Gurgaon
+Faridabad
+Mewat
+North West
+North
+North East
+East
+New Delhi
+Central Delhi
+West
+South West
+South
+Ganganagar
+Hanumangarh
+Bikaner
+Churu
+Jhunjhunun
+Alwar
+Bharatpur
+Dhaulpur
+Karauli
+Sawai Madhopur
+Dausa
+Jaipur
+Sikar
+Nagaur
+Jodhpur
+Jaisalmer
+Barmer
+Jalor
+Sirohi
+Pali
+Ajmer
+Tonk
+Bundi
+Bhilwara
+Rajsamand
+Udaipur
+Dungarpur
+Banswara
+Chittaurgarh
+Kota
+Baran
+Jhalawar
+Saharanpur
+Muzaffarnagar
+Bijnor
+Moradabad
+Rampur
+Jyotiba Phule Nagar
+Meerut
+Baghpat
+Ghaziabad
+Gautam Buddha Nagar
+Bulandshahar
+Aligarh
+Hathras
+Mathura
+Agra
+Firozabad
+Etah
+Mainpuri
+Budaun
+Bareilly
+Pilibhit
+Shahjahanpur
+Kheri
+Sitapur
+Hardoi
+Unnao
+Lucknow
+Rae Bareli
+Farrukhabad
+Kannauj
+Etawah
+Auraiya
+Kanpur Dehat
+Kanpur Nagar
+Jalaun
+Jhansi
+Lalitpur
+Hamirpur
+Mahoba
+Banda
+Chitrakoot
+Fatehpur
+Pratapgarh
+Kaushambi
+Allahabad
+Barabanki
+Faizabad
+Ambedkar Nagar
+Sultanpur
+Bahraich
+Shrawasti
+Balrampur
+Gonda
+Siddharthnagar
+Basti
+Sant Kabir Nagar
+Mahrajganj
+Gorakhpur
+Kushinagar
+Deoria
+Azamgarh
+Mau
+Ballia
+Jaunpur
+Ghazipur
+Chandauli
+Varanasi
+Sant Ravidas Nagar Bhadohi
+Mirzapur
+Sonbhadra
+Kashiramnagar
+Pashchim Champaran
+Purba Champaran
+Sheohar
+Sitamarhi
+Madhubani
+Supaul
+Araria
+Kishanganj
+Purnia
+Katihar
+Madhepura
+Saharsa
+Darbhanga
+Muzaffarpur
+Gopalganj
+Siwan
+Saran
+Vaishali
+Samastipur
+Begusarai
+Khagaria
+Bhagalpur
+Banka
+Munger
+Lakhisarai
+Sheikhpura
+Nalanda
+Patna
+Bhojpur
+Buxar
+Kaimur (Bhabua)
+Rohtas
+Jehanabad
+Aurangabad
+Gaya
+Nawada
+Jamui
+Arwal
+North
+West
+South
+East
+Tawang
+West Kameng
+East Kameng
+Papum Pare
+Lower Subansiri
+Upper Subansiri
+West Siang
+East Siang
+Upper Siang
+Dibang Valley
+Lohit
+Changlang
+Tirap
+Anjaw
+Kurungkumey
+Lower Dibang Valley
+Mon
+Tuensang
+Mokokchung
+Zunheboto
+Wokha
+Dimapur
+Kohima
+Phek
+Kiphire
+Longleng
+Peren
+Senapati (Excluding 3 Sub-Divisions)
+Tamenglong
+Churachandpur
+Bishnupur
+Thoubal
+Imphal West
+Imphal East
+Ukhrul
+Chandel
+Mamit
+Kolasib
+Aizawl
+Champhai
+Serchhip
+Lunglei
+Lawngtlai
+Saiha
+West Tripura
+South Tripura
+Dhalai
+North Tripura
+West Garo Hills
+East Garo Hills
+South Garo Hills
+West Khasi Hills
+Ri Bhoi
+East Khasi Hills
+Jaintia Hills
+Kokrajhar
+Dhubri
+Goalpara
+Bongaigaon
+Barpeta
+Kamrup
+Nalbari
+Darrang
+Marigaon
+Nagaon
+Sonitpur
+Lakhimpur
+Dhemaji
+Tinsukia
+Dibrugarh
+Sibsagar
+Jorhat
+Golaghat
+Karbi Anglong
+North Cachar Hills
+Cachar
+Karimganj
+Hailakandi
+Chirag
+Baksa
+Guwahati
+Udalguri
+Darjiling
+Jalpaiguri
+Koch Bihar
+Uttar Dinajpur
+Dakshin Dinajpur
+Maldah
+Murshidabad
+Birbhum
+Barddhaman
+Nadia
+North Twenty Four Parganas
+Hugli
+Bankura
+Puruliya
+Pashim Midnapur
+Haora
+Kolkata
+South  Twenty Four Parganas
+Purba Midnapur
+Garhwa
+Palamu
+Chatra
+Hazaribagh
+Kodarma
+Giridih
+Deoghar
+Godda
+Sahibganj
+Pakaur
+Dumka
+Dhanbad
+Bokaro
+Ranchi
+Lohardaga
+Gumla
+Pashchimi Singhbhum
+Purbi Singhbhum
+Latehar
+Simdega
+Jamtara
+Seraikela-kharsawan
+Bargarh
+Jharsuguda
+Sambalpur
+Debagarh
+Sundargarh
+Kendujhar
+Mayurbhanj
+Baleshwar
+Bhadrak
+Kendrapara
+Jagatsinghapur
+Cuttack
+Jajapur
+Dhenkanal
+Anugul
+Nayagarh
+Khordha
+Puri
+Ganjam
+Gajapati
+Kandhamal
+Baudh
+Sonapur
+Balangir
+Nuapada
+Kalahandi
+Rayagada
+Nabarangapur
+Koraput
+Malkangiri
+Koriya
+Surguja
+Jashpur
+Raigarh
+Korba
+Janjgir - Champa
+Bilaspur
+Kawardha
+Rajnandgaon
+Durg
+Raipur
+Mahasamund
+Dhamtari
+Kanker
+Bastar
+Dantewada
+Narayanpur
+Bijapur
+Sheopur
+Morena
+Bhind
+Gwalior
+Datia
+Shivpuri
+Guna
+Tikamgarh
+Chhatarpur
+Panna
+Sagar
+Damoh
+Satna
+Rewa
+Umaria
+Shahdol
+Sidhi
+Neemuch
+Mandsaur
+Ratlam
+Ujjain
+Shajapur
+Dewas
+Jhabua
+Dhar
+Indore
+West Nimar
+Barwani
+East Nimar
+Rajgarh
+Vidisha
+Bhopal
+Sehore
+Raisen
+Betul
+Harda
+Hoshangabad
+Katni
+Jabalpur
+Narsimhapur
+Dindori
+Mandla
+Chhindwara
+Seoni
+Balaghat
+Ashoknagar
+Anuppur
+Burhanpur
+Alirajpur
+Singrauli
+Kachchh
+Banas Kantha
+Patan
+Mahesana
+Sabar Kantha
+Gandhinagar
+Ahmadabad
+Surendranagar
+Rajkot
+Jamnagar
+Porbandar
+Junagadh
+Amreli
+Bhavnagar
+Anand
+Kheda
+Panch Mahals
+Dohad
+Vadodara
+Narmada
+Bharuch
+Surat
+The Dangs
+Navsari
+Valsad
+Diu
+Daman
+Dadra & Nagar Haveli
+Nandurbar
+Dhule
+Jalgaon
+Buldana
+Akola
+Washim
+Amravati
+Wardha
+Nagpur
+Bhandara
+Gondiya
+Gadchiroli
+Chandrapur
+Yavatmal
+Nanded
+Hingoli
+Parbhani
+Jalna
+Aurangabad
+Nashik
+Thane
+Mumbai (Suburban) an
+Raigarh
+Pune
+Ahmadnagar
+Bid
+Latur
+Osmanabad
+Solapur
+Satara
+Ratnagiri
+Sindhudurg
+Kolhapur
+Sangli
+Adilabad
+Nizamabad
+Karimnagar
+Medak
+Hyderabad and Rangar
+Rangareddi
+Mahbubnagar
+Nalgonda
+Warangal
+Khammam
+Srikakulam
+Vizianagaram
+Visakhapatnam
+East Godavari
+West Godavari
+Krishna
+Guntur
+Prakasam
+Nellore
+Cuddapah
+Kurnool
+Anantapur
+Chittoor
+Belgaum
+Bagalkot
+Bijapur
+Gulbarga
+Bidar
+Raichur
+Koppal
+Gadag
+Dharwad
+Uttara Kannada
+Haveri
+Bellary
+Chitradurga
+Davanagere
+Shimoga
+Udupi
+Chikmagalur
+Tumkur
+Kolar
+Bangalore
+Bangalore Rural
+Mandya
+Hassan
+Dakshina Kannada
+Kodagu
+Mysore
+Chamarajanagar
+Ramanagar
+Chikkaballapura
+North Goa
+South Goa
+Lakshadweep
+Kasaragod
+Kannur
+Wayanad
+Kozhikode
+Malappuram
+Palakkad
+Thrissur
+Ernakulam
+Idukki
+Kottayam
+Alappuzha
+Pathanamthitta
+Kollam
+Thiruvananthapuram
+Thiruvallur
+Chennai
+Kancheepuram
+Vellore
+Dharmapuri
+Tiruvannamalai
+Viluppuram
+Salem
+Namakkal
+Erode
+The Nilgiris
+Coimbatore
+Dindigul
+Karur
+Tiruchirappalli
+Perambalur
+Ariyalur
+Cuddalore
+Nagapattinam
+Thiruvarur
+Thanjavur
+Pudukkottai
+Sivaganga
+Madurai
+Theni
+Virudhunagar
+Ramanathapuram
+Thoothukkudi
+Tirunelveli
+Kanniyakumari
+Krishnagiri
+Yanam
+Pondicherry
+Mahe
+Karaikal
+South Andamans
+Nicobars
+North & middle Andamans

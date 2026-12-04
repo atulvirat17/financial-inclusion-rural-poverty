@@ -1,0 +1,17 @@
+Group,Outcome,Subgroup,Estimate,SE,p_diff
+SC/ST household,log_mpce,No,0.0039,0.0105,0.893
+SC/ST household,log_mpce,Yes,0.006,0.014,0.893
+SC/ST household,poor,No,-0.0804,0.0096,0.707
+SC/ST household,poor,Yes,-0.0861,0.0149,0.707
+Landless,log_mpce,No,0.0013,0.0108,0.52
+Landless,log_mpce,Yes,0.0111,0.0132,0.52
+Landless,poor,No,-0.0686,0.0107,0.018
+Landless,poor,Yes,-0.1026,0.0128,0.018
+Agricultural labour household,log_mpce,No,0.0027,0.0101,0.507
+Agricultural labour household,log_mpce,Yes,0.0144,0.0162,0.507
+Agricultural labour household,poor,No,-0.0785,0.01,0.268
+Agricultural labour household,poor,Yes,-0.0965,0.0151,0.268
+Female-headed,log_mpce,No,0.0038,0.0095,0.884
+Female-headed,log_mpce,Yes,0.0074,0.0247,0.884
+Female-headed,poor,No,-0.0816,0.0095,0.941
+Female-headed,poor,Yes,-0.0835,0.0237,0.941

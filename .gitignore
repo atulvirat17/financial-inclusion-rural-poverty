@@ -1,0 +1,19 @@
+# NSS unit-level microdata: obtained from MoSPI under its terms; do not republish
+data/raw/
+*.zip
+
+# Derived data (rebuilt by R/02_clean.R or stata/01_clean.do)
+data/processed/
+
+# Real-data inputs you build yourself can be committed; delete these lines if you prefer to keep them private
+# data/district_branches.csv
+# data/nss_district_crosswalk.csv
+
+# R / Stata / OS clutter
+.Rhistory
+.RData
+.Rproj.user/
+*.smcl
+*.log
+.DS_Store
+Thumbs.db

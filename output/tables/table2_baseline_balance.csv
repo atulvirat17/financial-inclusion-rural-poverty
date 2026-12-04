@@ -1,0 +1,15 @@
+Sample,Variable,Other,Underbanked,Difference,p_value
+All districts,log_mpce,6.432,6.191,-0.242,0
+All districts,poor,0.208,0.402,0.194,0
+All districts,hhsize,4.602,4.592,-0.01,0.731
+All districts,head_educ,5.567,5.523,-0.044,0.546
+All districts,land,0.494,0.485,-0.009,0.464
+All districts,sc_st,0.324,0.32,-0.005,0.473
+All districts,aglab,0.226,0.233,0.007,0.275
+|log ratio| <= 0.30,log_mpce,6.363,6.259,-0.104,0
+|log ratio| <= 0.30,poor,0.249,0.335,0.086,0.001
+|log ratio| <= 0.30,hhsize,4.59,4.621,0.031,0.427
+|log ratio| <= 0.30,head_educ,5.592,5.491,-0.101,0.331
+|log ratio| <= 0.30,land,0.492,0.483,-0.009,0.58
+|log ratio| <= 0.30,sc_st,0.318,0.325,0.006,0.525
+|log ratio| <= 0.30,aglab,0.23,0.23,0,0.97

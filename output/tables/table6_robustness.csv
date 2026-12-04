@@ -1,0 +1,41 @@
+Check,Outcome,Estimate,SE,Districts,Stars
+Baseline (all districts),log_branches_pl,0.1592,0.0165,400,***
+Baseline (all districts),log_mpce,0.0047,0.0092,400,""
+Baseline (all districts),log_mpce_comp,-0.0101,0.0107,400,""
+Baseline (all districts),poor,-0.0821,0.0092,400,***
+Local: |log ratio| <= 0.50,log_branches_pl,0.1656,0.0187,307,***
+Local: |log ratio| <= 0.50,log_mpce,0.0082,0.0105,307,""
+Local: |log ratio| <= 0.50,log_mpce_comp,-0.0019,0.0122,307,""
+Local: |log ratio| <= 0.50,poor,-0.071,0.0105,307,***
+Local: |log ratio| <= 0.30,log_branches_pl,0.192,0.0254,202,***
+Local: |log ratio| <= 0.30,log_mpce,0.0291,0.0134,202,**
+Local: |log ratio| <= 0.30,log_mpce_comp,0.0268,0.0155,202,*
+Local: |log ratio| <= 0.30,poor,-0.0544,0.0124,202,***
+Local: |log ratio| <= 0.20,log_branches_pl,0.1846,0.0305,143,***
+Local: |log ratio| <= 0.20,log_mpce,0.0198,0.0159,143,""
+Local: |log ratio| <= 0.20,log_mpce_comp,0.0179,0.0185,143,""
+Local: |log ratio| <= 0.20,poor,-0.0366,0.0132,143,***
+District 2004-05 traits x Post,log_branches_pl,0.1788,0.0213,400,***
+District 2004-05 traits x Post,log_mpce,-0.0301,0.0117,400,**
+District 2004-05 traits x Post,log_mpce_comp,-0.0369,0.0138,400,***
+District 2004-05 traits x Post,poor,0.0012,0.0083,400,""
+Running-variable trends x Post,log_branches_pl,0.2008,0.0291,400,***
+Running-variable trends x Post,log_mpce,0.0332,0.0164,400,**
+Running-variable trends x Post,log_mpce_comp,0.0363,0.0191,400,*
+Running-variable trends x Post,poor,-0.0408,0.0153,400,***
+Combined: traits + running-var trends x Post,log_branches_pl,0.2031,0.0294,400,***
+Combined: traits + running-var trends x Post,log_mpce,0.0264,0.0154,400,*
+Combined: traits + running-var trends x Post,log_mpce_comp,0.0299,0.0183,400,""
+Combined: traits + running-var trends x Post,poor,-0.0239,0.0109,400,**
+Unweighted,log_branches_pl,0.1592,0.0165,400,***
+Unweighted,log_mpce,-6e-04,0.0085,400,""
+Unweighted,log_mpce_comp,-0.0157,0.0099,400,""
+Unweighted,poor,-0.0788,0.0086,400,***
+PLACEBO cutoff at 0.75 x national avg,log_branches_pl,-0.0041,0.0267,179,""
+PLACEBO cutoff at 0.75 x national avg,log_mpce,-0.003,0.0146,179,""
+PLACEBO cutoff at 0.75 x national avg,log_mpce_comp,-0.0132,0.0169,179,""
+PLACEBO cutoff at 0.75 x national avg,poor,-0.0557,0.0134,179,***
+PLACEBO cutoff at 1.30 x national avg,log_branches_pl,-0.0298,0.0228,221,""
+PLACEBO cutoff at 1.30 x national avg,log_mpce,-0.0259,0.0117,221,**
+PLACEBO cutoff at 1.30 x national avg,log_mpce_comp,-0.0362,0.0134,221,***
+PLACEBO cutoff at 1.30 x national avg,poor,-0.0122,0.0129,221,""

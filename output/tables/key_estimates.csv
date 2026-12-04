@@ -1,0 +1,14 @@
+model,est,se,t
+FS: log_bpl,0.1592,0.0165,9.63
+FS: bpl levels,-0.3139,0.1962,-1.6
+RF: log_mpce,0.0047,0.0092,0.51
+RF: log_mpce_comp,-0.0101,0.0107,-0.94
+RF: poor,-0.0821,0.0092,-8.95
+RF: pov_gap,-0.0332,0.0029,-11.28
+OLS: log_bpl->log_mpce,0.3554,0.0126,28.19
+DistFE: log_bpl->log_mpce,0.2674,0.0198,13.49
+2SLS: log_bpl->log_mpce,0.0295,0.0558,0.53
+2SLS: log_bpl->poor,-0.5145,0.0694,-7.41
+2SLS+trends: log_bpl->log_mpce,0.1298,0.0669,1.94
+2SLS+trends: log_bpl->poor,-0.1171,0.0499,-2.35
+2SLS+trends: log_bpl->log_mpce_comp,0.1467,0.0797,1.84

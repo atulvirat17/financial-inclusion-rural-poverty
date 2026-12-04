@@ -1,0 +1,11 @@
+Check,Estimate_log_branches_pl,Estimate_log_mpce,Estimate_log_mpce_comp,Estimate_poor,SE_log_branches_pl,SE_log_mpce,SE_log_mpce_comp,SE_poor
+Baseline (all districts),0.1592,0.0047,-0.0101,-0.0821,0.0165,0.0092,0.0107,0.0092
+Combined: traits + running-var trends x Post,0.2031,0.0264,0.0299,-0.0239,0.0294,0.0154,0.0183,0.0109
+District 2004-05 traits x Post,0.1788,-0.0301,-0.0369,0.0012,0.0213,0.0117,0.0138,0.0083
+Local: |log ratio| <= 0.20,0.1846,0.0198,0.0179,-0.0366,0.0305,0.0159,0.0185,0.0132
+Local: |log ratio| <= 0.30,0.192,0.0291,0.0268,-0.0544,0.0254,0.0134,0.0155,0.0124
+Local: |log ratio| <= 0.50,0.1656,0.0082,-0.0019,-0.071,0.0187,0.0105,0.0122,0.0105
+PLACEBO cutoff at 0.75 x national avg,-0.0041,-0.003,-0.0132,-0.0557,0.0267,0.0146,0.0169,0.0134
+PLACEBO cutoff at 1.30 x national avg,-0.0298,-0.0259,-0.0362,-0.0122,0.0228,0.0117,0.0134,0.0129
+Running-variable trends x Post,0.2008,0.0332,0.0363,-0.0408,0.0291,0.0164,0.0191,0.0153
+Unweighted,0.1592,-6e-04,-0.0157,-0.0788,0.0165,0.0085,0.0099,0.0086

@@ -1,0 +1,7 @@
+Test,Pass
+"2SLS + trends, comparable MPCE: within 2 SE of true elasticity",TRUE
+Cross-sectional OLS biased upward,TRUE
+District-FE OLS biased upward,TRUE
+Combined-spec first stage within 2 SE of true effect,TRUE
+Combined-spec DiD on comparable MPCE within 2 SE of true ITT,TRUE
+Placebo cutoffs: no significant first-stage jump,TRUE

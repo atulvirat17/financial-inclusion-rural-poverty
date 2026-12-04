@@ -1,0 +1,36 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Multivariate regression vs. causal estimates: elasticity of MPCE to bank branches},
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+note{ }={Columns 1-4: log real MPCE (2011-12 on Type 2 / MMRP); column 5: MPCE excluding items with different recall periods across rounds; column 6: poverty headcount. Trend controls = district 2004-05 poverty, SC/ST share and mean log MPCE x Post, and log(pop per branch / national average) x Post on each side of the cutoff. Weighted; SEs clustered by district.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-7}{solid, black, 0.05em},
+hline{14}={1-7}{solid, black, 0.05em},
+hline{1}={1-7}{solid, black, 0.08em},
+hline{19}={1-7}{solid, black, 0.08em},
+column{2-7}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& OLS & District FE & 2SLS & 2SLS + trends & 2SLS + trends: comparable MPCE & 2SLS + trends: Poor \\
+log branches per lakh & 0.355*** & 0.267*** & 0.030 & 0.130* & 0.147* & -0.117** \\
+& (0.013) & (0.020) & (0.056) & (0.067) & (0.080) & (0.050) \\
+log household size & -0.114*** & -0.115*** & -0.114*** & -0.114*** & -0.129*** & 0.065*** \\
+& (0.004) & (0.004) & (0.004) & (0.004) & (0.004) & (0.004) \\
+Head's education (yrs) & 0.020*** & 0.020*** & 0.020*** & 0.020*** & 0.022*** & -0.011*** \\
+& (0.000) & (0.000) & (0.000) & (0.000) & (0.000) & (0.000) \\
+Female head & 0.005 & 0.002 & 0.002 & 0.002 & 0.002 & -0.006 \\
+& (0.006) & (0.006) & (0.006) & (0.006) & (0.007) & (0.006) \\
+Land owned (ha) & -0.004 & -0.004* & -0.004* & -0.004* & -0.005* & -0.000 \\
+& (0.002) & (0.002) & (0.002) & (0.002) & (0.003) & (0.002) \\
+SC/ST & -0.095*** & -0.096*** & -0.096*** & -0.096*** & -0.110*** & 0.064*** \\
+& (0.004) & (0.004) & (0.004) & (0.004) & (0.005) & (0.005) \\
+Observations & 48000 & 48000 & 48000 & 48000 & 48000 & 48000 \\
+R2 & 0.389 & 0.436 & 1.000 & 1.000 & 1.000 & 1.000 \\
+First-stage F (cluster-robust) &  &  & 98.8 & 51.4 & 51.4 & 51.4 \\
+District FE & No & Yes & Yes & Yes & Yes & Yes \\
+Trend controls & No & No & No & Yes & Yes & Yes \\
+\end{talltblr}
+\end{table}
